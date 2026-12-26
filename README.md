@@ -165,5 +165,5 @@ penyaringan dan agregasinya sudah tersimpan di dalam proyek.
 
 ## Link Deployment
 
-- Repositori GitHub: [isi link repositori GitHub]
-- Aplikasi Vercel: [isi link aplikasi Vercel]
+- Repositori GitHub: https://github.com/tripanjiutomo/dashboard-youtube-trending-indonesia
+- Aplikasi Vercel: https://dashboard-youtube-trending-indonesi.vercel.app/

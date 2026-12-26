@@ -727,6 +727,7 @@ footer {
 }
 
 
+/* Fresh Lime layout reference */
 .page-eyebrow {
   display: flex;
   align-items: center;
@@ -824,6 +825,7 @@ footer {
 }
 
 
+/* Compact first row approved from layout */
 .revenue-card,
 .overview-card {
   align-self: stretch;
@@ -840,6 +842,7 @@ footer {
 }
 
 
+/* Exact compact first-row alignment */
 .revenue-card,
 .overview-card {
   display: flex;
@@ -876,5 +879,42 @@ footer {
 
   .prism-card {
     width: min(312px, 78%);
+  }
+}
+
+/* Carousel clipping fix after Vercel visual check */
+.prism-stage {
+  height: 336px;
+}
+
+.prism-card {
+  width: min(292px, 62%);
+}
+
+.prism-caption {
+  padding: 12px 15px 13px;
+}
+
+.prism-controls {
+  padding-top: 4px;
+}
+
+@media (max-width: 820px) {
+  .prism-stage {
+    height: 330px;
+  }
+
+  .prism-card {
+    width: min(282px, 76%);
+  }
+}
+
+@media (max-width: 560px) {
+  .prism-stage {
+    height: 322px;
+  }
+
+  .prism-card {
+    width: min(272px, 82%);
   }
 }

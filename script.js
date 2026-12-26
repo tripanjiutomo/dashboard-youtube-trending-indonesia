@@ -92,7 +92,7 @@ function renderSummary(data) {
   elements.heroTitle.textContent = hero.title;
   elements.heroMeta.textContent = hero.channel;
   elements.heroViews.textContent = formatCompact(hero.views);
-  elements.heroLikes.textContent = hero.likes == null ? '—' : formatCompact(hero.likes);
+  elements.heroLikes.textContent = hero.likes == null ? '-' : formatCompact(hero.likes);
   elements.heroPublished.textContent = dateFormat.format(new Date(hero.publishedAt));
   elements.heroWatchLink.href = safeHttpsUrl(hero.url) || '#';
   elements.heroWatchLink.classList.remove('is-disabled');
