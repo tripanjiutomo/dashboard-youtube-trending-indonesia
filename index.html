@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Dashboard video musik trending YouTube Indonesia 2025–2026 dari dataset Kaggle, dengan bar chart, line chart, dan pie chart berbasis Chart.js.">
+  <title>Dashboard Video Musik Trending YouTube Indonesia 2025–2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="page-shell">
+    <section class="page-heading">
+      <div>
+        <p class="page-eyebrow"><span aria-hidden="true"></span>Dashboard Visualisasi Data</p>
+        <h1>Video Musik Trending YouTube Indonesia</h1>
+        <div class="heading-rule" aria-hidden="true"></div>
+        <p class="subtitle">
+          Dashboard ini memetakan 19.636 kemunculan video musik pada daftar
+          trending Indonesia dari 1 Januari 2025 sampai 24 Desember 2026.
+        </p>
+      </div>
+    </section>
+
+    <div id="statusBanner" class="status-banner is-error" role="alert" hidden></div>
+
+    <main id="dashboard" class="dashboard-grid" aria-busy="true">
+      <section class="card revenue-card" aria-labelledby="totalAppearancesLabel">
+        <div class="card-header">
+          <h2 id="totalAppearancesLabel">Kemunculan Trending</h2>
+        </div>
+        <p id="totalAppearances" class="big-number">—</p>
+        <p class="metric-note">
+          <span class="metric-chip"><span id="uniqueVideos">—</span> video unik</span>
+        </p>
+        <div class="mini-summary">
+          <div>
+            <span>Video dengan views tertinggi pada 24 Desember 2026</span>
+            <strong id="heroTitle">Menunggu data</strong>
+            <small id="heroMeta">Nama channel akan tampil di sini.</small>
+          </div>
+          <a id="heroWatchLink" class="watch-button is-disabled" href="#" target="_blank" rel="noopener noreferrer"
+            aria-disabled="true">Tonton ↗</a>
+        </div>
+        <div class="mini-stats">
+          <div><span>Views</span><strong id="heroViews">—</strong></div>
+          <div><span>Likes</span><strong id="heroLikes">—</strong></div>
+          <div><span>Diterbitkan</span><strong id="heroPublished">—</strong></div>
+        </div>
+      </section>
+
+      <section class="card overview-card" aria-labelledby="topTenTitle">
+        <div class="card-header">
+          <div>
+            <h2 id="topTenTitle">10 Lagu Trending Teratas</h2>
+            <p class="card-description">Sepuluh video dengan views tertinggi pada 24 Desember 2026.</p>
+          </div>
+        </div>
+        <div id="topTenCarousel" class="prism-carousel-root" aria-label="Carousel sepuluh lagu trending teratas"></div>
+      </section>
+
+      <section class="card summary-card" aria-labelledby="summaryTitle">
+        <p class="card-kicker">Pengantar Visualisasi</p>
+        <h2 id="summaryTitle">Apa yang Ditunjukkan Tiga Grafik?</h2>
+        <p class="card-description">Bagian ini menjelaskan makna setiap grafik sebelum data divisualisasikan. Kesimpulan
+          dari hasil grafik berada di bagian akhir dashboard.</p>
+        <div class="summary-grid">
+          <article class="summary-item summary-bar">
+            <span class="summary-number">01</span>
+            <h3>Bar Chart</h3>
+            <p>Bar chart membandingkan views kumulatif sepuluh video musik dengan views tertinggi selama 2025–2026.
+              Semakin panjang batangnya, semakin besar views kumulatif video tersebut.</p>
+          </article>
+          <article class="summary-item summary-line">
+            <span class="summary-number">02</span>
+            <h3>Line Chart</h3>
+            <p>Line chart menunjukkan perubahan rata-rata kemunculan video musik per hari tercatat pada setiap bulan.
+              Garis yang naik menunjukkan rata-rata kemunculan yang lebih tinggi, sedangkan garis yang turun menunjukkan
+              rata-rata yang lebih rendah.</p>
+          </article>
+          <article class="summary-item summary-pie">
+            <span class="summary-number">03</span>
+            <h3>Pie Chart</h3>
+            <p>Pie chart menunjukkan bagian setiap kuartal dari seluruh 19.636 kemunculan. Semakin besar irisannya,
+              semakin besar proporsi kemunculan pada kuartal tersebut.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="card chart-card bar-card" aria-labelledby="barTitle">
+        <div class="card-header">
+          <div>
+            <p class="card-kicker">01 · Bar Chart</p>
+            <h2 id="barTitle">Views Tertinggi selama 2025–2026</h2>
+          </div>
+        </div>
+        <p class="card-description">Sepuluh video dengan views kumulatif tertinggi yang tercatat ketika video tersebut
+          masuk daftar trending Indonesia.</p>
+        <div class="chart-container chart-container-bar">
+          <canvas id="barChart" role="img"
+            aria-label="Bar chart sepuluh video musik trending Indonesia dengan views tertinggi selama 2025 sampai 2026"></canvas>
+        </div>
+        <p id="barInsight" class="insight-strip">Ringkasan grafik dimuat bersama data.</p>
+      </section>
+
+      <section class="card chart-card line-card" aria-labelledby="lineTitle">
+        <div class="card-header">
+          <div>
+            <p class="card-kicker">02 · Line Chart</p>
+            <h2 id="lineTitle">Kemunculan per Hari Tercatat</h2>
+          </div>
+        </div>
+        <p class="card-description">Setiap titik menunjukkan rata-rata kemunculan video musik per hari tercatat dalam
+          satu bulan, dari Januari 2025 sampai Desember 2026.</p>
+        <div class="chart-container">
+          <canvas id="lineChart" role="img"
+            aria-label="Line chart kemunculan video musik trending Indonesia per hari tercatat setiap bulan"></canvas>
+        </div>
+        <p id="lineInsight" class="insight-strip">Ringkasan grafik dimuat bersama data.</p>
+      </section>
+
+      <section class="card chart-card pie-card" aria-labelledby="pieTitle">
+        <div class="card-header">
+          <div>
+            <p class="card-kicker">03 · Pie Chart</p>
+            <h2 id="pieTitle">Proporsi Kemunculan per Kuartal</h2>
+          </div>
+        </div>
+        <p class="card-description">Setiap irisan menunjukkan proporsi kemunculan pada satu kuartal dari seluruh 19.636
+          kemunculan. Kuartal Okt–Des 2026 hanya mencakup 84 hari tercatat sampai 24 Desember 2026.</p>
+        <div class="chart-container chart-container-pie">
+          <canvas id="pieChart" role="img"
+            aria-label="Pie chart proporsi kemunculan video musik trending Indonesia per kuartal"></canvas>
+        </div>
+        <p id="pieInsight" class="insight-strip">Ringkasan grafik dimuat bersama data.</p>
+      </section>
+
+      <section class="card note-card" aria-labelledby="noteTitle">
+        <p class="card-kicker">Kesimpulan</p>
+        <h2 id="noteTitle">Kesimpulan Dashboard</h2>
+        <div class="note-grid">
+          <p class="conclusion-card">
+            LISA - SaWaDiKa (Official Music Video) mencatat views kumulatif
+            tertinggi selama periode pengamatan, yaitu 143.312.051 views.
+            Nilai tersebut setara dengan 1,58 kali views video peringkat kedua.
+          </p>
+          <p class="conclusion-card">
+            Rata-rata kemunculan per hari tercatat berfluktuasi selama
+            2025–2026. Nilai tertinggi terjadi pada Juni 2025 sebesar 39,03
+            kemunculan per hari tercatat, sedangkan nilai terendah terjadi
+            pada Januari 2025 sebesar 20,29 kemunculan per hari tercatat.
+          </p>
+          <p class="conclusion-card">
+            Kemunculan video musik trending tersebar pada delapan kuartal
+            dengan proporsi 10,37% sampai 14,94%. Proporsi terbesar berasal
+            dari kuartal Apr–Jun 2025, sedangkan proporsi terkecil berasal
+            dari kuartal Jan–Mar 2026.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

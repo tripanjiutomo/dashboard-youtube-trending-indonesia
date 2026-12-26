@@ -1,0 +1,593 @@
+{
+  "meta": {
+    "title": "Dashboard Video Musik Trending YouTube Indonesia 2025–2026",
+    "source": "Kaggle — Youtube Trending Videos Dataset - Daily Update oleh Caner Konuk",
+    "sourceUrl": "https://www.kaggle.com/datasets/canerkonuk/youtube-trending-videos-global",
+    "license": "CC0: Public Domain",
+    "country": "Indonesia",
+    "category": "Music",
+    "startDate": "2025-01-01",
+    "endDate": "2026-12-24",
+    "rows": 19636,
+    "uniqueVideos": 7136,
+    "recordedDays": 715,
+    "missingDates": [
+      "2025-04-18",
+      "2025-10-14",
+      "2026-06-10",
+      "2026-06-11",
+      "2026-06-12",
+      "2026-06-26",
+      "2026-08-10",
+      "2026-12-03"
+    ],
+    "latestDate": "2026-12-24",
+    "latestCount": 29
+  },
+  "topLatest": [
+    {
+      "rank": 1,
+      "id": "9kWvsMCzyCU",
+      "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
+      "channel": "HYBE LABELS",
+      "thumbnail": "https://i.ytimg.com/vi/9kWvsMCzyCU/default.jpg",
+      "publishedAt": "2026-12-22T13:00:01+00:00",
+      "trendingDate": "2026-12-24",
+      "views": 5885870,
+      "likes": 297127,
+      "comments": 22382,
+      "url": "https://www.youtube.com/watch?v=9kWvsMCzyCU"
+    },
+    {
+      "rank": 2,
+      "id": "xwPgWT-bgLE",
+      "title": "Happier",
+      "channel": "Marshmello - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/xwPgWT-bgLE/default.jpg",
+      "publishedAt": "2026-12-22T09:08:59+00:00",
+      "trendingDate": "2026-12-24",
+      "views": 1120612,
+      "likes": 11401,
+      "comments": 74,
+      "url": "https://www.youtube.com/watch?v=xwPgWT-bgLE"
+    },
+    {
+      "rank": 3,
+      "id": "J5_4o624ug8",
+      "title": "Maulana Ardiansyah Ft. Laila Ayu - Perceraian Lara (LIVE) | Perceraian diujung kehancuran",
+      "channel": "TA PRO Music & Publishing",
+      "thumbnail": "https://i.ytimg.com/vi/J5_4o624ug8/default.jpg",
+      "publishedAt": "2026-12-21T12:00:11+00:00",
+      "trendingDate": "2026-12-24",
+      "views": 780183,
+      "likes": 3538,
+      "comments": 489,
+      "url": "https://www.youtube.com/watch?v=J5_4o624ug8"
+    },
+    {
+      "rank": 4,
+      "id": "y_2m46DdKMs",
+      "title": "Backstreet Boys - Shape Of My Heart (Lyrics)",
+      "channel": "3starz",
+      "thumbnail": "https://i.ytimg.com/vi/y_2m46DdKMs/default.jpg",
+      "publishedAt": "2026-12-21T08:59:05+00:00",
+      "trendingDate": "2026-12-24",
+      "views": 517181,
+      "likes": 742,
+      "comments": 16,
+      "url": "https://www.youtube.com/watch?v=y_2m46DdKMs"
+    },
+    {
+      "rank": 5,
+      "id": "ToH8vmS03_8",
+      "title": "Marshmello, Khalid - Silence (Lyrics)",
+      "channel": "Slow Hours",
+      "thumbnail": "https://i.ytimg.com/vi/ToH8vmS03_8/default.jpg",
+      "publishedAt": "2026-12-18T13:00:23+00:00",
+      "trendingDate": "2026-12-24",
+      "views": 494275,
+      "likes": 771,
+      "comments": 3,
+      "url": "https://www.youtube.com/watch?v=ToH8vmS03_8"
+    },
+    {
+      "rank": 6,
+      "id": "L2rnJ5ZlFf0",
+      "title": "SALAH APA - SHINTA GISUL FT MALA AGATHA | SALAH APA YANG TAK KU MAAFKAN (LIVE VIDEO) DANGDUT EMPERAN",
+      "channel": "Mala Agatha Official",
+      "thumbnail": "https://i.ytimg.com/vi/L2rnJ5ZlFf0/default.jpg",
+      "publishedAt": "2026-12-23T12:00:10+00:00",
+      "trendingDate": "2026-12-24",
+      "views": 345543,
+      "likes": 1460,
+      "comments": 520,
+      "url": "https://www.youtube.com/watch?v=L2rnJ5ZlFf0"
+    },
+    {
+      "rank": 7,
+      "id": "_2AuKhuIx8c",
+      "title": "Nike Ardilla & Andi Rianto - Bintang Kehidupan (Official Music Video)",
+      "channel": "Musica Studios",
+      "thumbnail": "https://i.ytimg.com/vi/_2AuKhuIx8c/default.jpg",
+      "publishedAt": "2026-12-21T09:00:08+00:00",
+      "trendingDate": "2026-12-24",
+      "views": 311835,
+      "likes": 4394,
+      "comments": 762,
+      "url": "https://www.youtube.com/watch?v=_2AuKhuIx8c"
+    },
+    {
+      "rank": 8,
+      "id": "qWO-yzgNjkQ",
+      "title": "Hearts2Hearts 하츠투하츠 '으르렁 (Growl)' Dance Practice (Original Song by EXO)",
+      "channel": "Hearts2Hearts",
+      "thumbnail": "https://i.ytimg.com/vi/qWO-yzgNjkQ/default.jpg",
+      "publishedAt": "2026-12-24T11:00:21+00:00",
+      "trendingDate": "2026-12-24",
+      "views": 275317,
+      "likes": 28021,
+      "comments": 1791,
+      "url": "https://www.youtube.com/watch?v=qWO-yzgNjkQ"
+    },
+    {
+      "rank": 9,
+      "id": "0AkpPGibNis",
+      "title": "DAHLIA - Dini Kurnia (Official Music Video) DK MUSIK LIVE at Tabur Tuai",
+      "channel": "Dini Kurnia Official",
+      "thumbnail": "https://i.ytimg.com/vi/0AkpPGibNis/default.jpg",
+      "publishedAt": "2026-12-20T08:15:11+00:00",
+      "trendingDate": "2026-12-24",
+      "views": 229739,
+      "likes": 797,
+      "comments": 109,
+      "url": "https://www.youtube.com/watch?v=0AkpPGibNis"
+    },
+    {
+      "rank": 10,
+      "id": "iXBlEO8fcdk",
+      "title": "KAPILUT - Rini Epeledut ",
+      "channel": "RINI EPELEDUT OFFICIAL",
+      "thumbnail": "https://i.ytimg.com/vi/iXBlEO8fcdk/default.jpg",
+      "publishedAt": "2026-12-18T11:00:21+00:00",
+      "trendingDate": "2026-12-24",
+      "views": 228497,
+      "likes": 307,
+      "comments": 60,
+      "url": "https://www.youtube.com/watch?v=iXBlEO8fcdk"
+    }
+  ],
+  "topPeriod": [
+    {
+      "rank": 1,
+      "id": "FyS5dAywkEo",
+      "title": "LISA - SaWaDiKa (Official Music Video)",
+      "channel": "LISAOfficialVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/FyS5dAywkEo/default.jpg",
+      "publishedAt": "2026-09-04T00:00:05+00:00",
+      "trendingDate": "2026-09-08",
+      "views": 143312051,
+      "likes": 2367941,
+      "comments": 234042,
+      "url": "https://www.youtube.com/watch?v=FyS5dAywkEo",
+      "trendingDays": 5
+    },
+    {
+      "rank": 2,
+      "id": "CgCVZdcKcqY",
+      "title": "BLACKPINK - ‘뛰어(JUMP)’ M/V",
+      "channel": "BLACKPINK",
+      "thumbnail": "https://i.ytimg.com/vi/CgCVZdcKcqY/default.jpg",
+      "publishedAt": "2025-07-11T04:00:07+00:00",
+      "trendingDate": "2025-07-22",
+      "views": 90701140,
+      "likes": 4814026,
+      "comments": 392380,
+      "url": "https://www.youtube.com/watch?v=CgCVZdcKcqY",
+      "trendingDays": 12
+    },
+    {
+      "rank": 3,
+      "id": "vBynw9Isr28",
+      "title": "Lady Gaga - Abracadabra (Official Music Video)",
+      "channel": "LadyGagaVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/vBynw9Isr28/default.jpg",
+      "publishedAt": "2025-02-03T03:30:28+00:00",
+      "trendingDate": "2025-03-02",
+      "views": 65663025,
+      "likes": 2309716,
+      "comments": 145835,
+      "url": "https://www.youtube.com/watch?v=vBynw9Isr28",
+      "trendingDays": 24
+    },
+    {
+      "rank": 4,
+      "id": "-5ZXrO_lYSA",
+      "title": "LISA - Tarantino (Official Music Video)",
+      "channel": "LISAOfficialVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/-5ZXrO_lYSA/default.jpg",
+      "publishedAt": "2026-10-23T04:00:07+00:00",
+      "trendingDate": "2026-10-28",
+      "views": 65390552,
+      "likes": 1090765,
+      "comments": 71788,
+      "url": "https://www.youtube.com/watch?v=-5ZXrO_lYSA",
+      "trendingDays": 6
+    },
+    {
+      "rank": 5,
+      "id": "JSFG-IE8n_c",
+      "title": "JENNIE - like JENNIE (Official Video)",
+      "channel": "JennieRubyJaneVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/JSFG-IE8n_c/default.jpg",
+      "publishedAt": "2025-03-07T05:00:06+00:00",
+      "trendingDate": "2025-04-06",
+      "views": 63706694,
+      "likes": 2563147,
+      "comments": 134585,
+      "url": "https://www.youtube.com/watch?v=JSFG-IE8n_c",
+      "trendingDays": 27
+    },
+    {
+      "rank": 6,
+      "id": "eA0lHNZ1KCA",
+      "title": "ROSÉ - toxic till the end (OFFICIAL MUSIC VIDEO)",
+      "channel": "ROSÉ",
+      "thumbnail": "https://i.ytimg.com/vi/eA0lHNZ1KCA/default.jpg",
+      "publishedAt": "2024-12-06T05:00:06+00:00",
+      "trendingDate": "2025-01-10",
+      "views": 62855642,
+      "likes": 2081700,
+      "comments": 89909,
+      "url": "https://www.youtube.com/watch?v=eA0lHNZ1KCA",
+      "trendingDays": 10
+    },
+    {
+      "rank": 7,
+      "id": "oC6brLXQe4I",
+      "title": "BABYMONSTER - 'DESERVE' M/V",
+      "channel": "BABYMONSTER",
+      "thumbnail": "https://i.ytimg.com/vi/oC6brLXQe4I/default.jpg",
+      "publishedAt": "2026-10-23T04:00:09+00:00",
+      "trendingDate": "2026-10-28",
+      "views": 61890116,
+      "likes": 781047,
+      "comments": 52961,
+      "url": "https://www.youtube.com/watch?v=oC6brLXQe4I",
+      "trendingDays": 6
+    },
+    {
+      "rank": 8,
+      "id": "hAONx6nuEgI",
+      "title": "i-dle (아이들) 'Good Thing' Official Music Video",
+      "channel": "i-dle (아이들)",
+      "thumbnail": "https://i.ytimg.com/vi/hAONx6nuEgI/default.jpg",
+      "publishedAt": "2025-05-19T09:00:02+00:00",
+      "trendingDate": "2025-06-12",
+      "views": 58184031,
+      "likes": 379381,
+      "comments": 27961,
+      "url": "https://www.youtube.com/watch?v=hAONx6nuEgI",
+      "trendingDays": 22
+    },
+    {
+      "rank": 9,
+      "id": "kbEC-AGr9n0",
+      "title": "LISA - BORN AGAIN feat. Doja Cat & RAYE (Official Music Video)",
+      "channel": "LLOUD Official",
+      "thumbnail": "https://i.ytimg.com/vi/kbEC-AGr9n0/default.jpg",
+      "publishedAt": "2025-02-07T00:00:07+00:00",
+      "trendingDate": "2025-03-03",
+      "views": 57401488,
+      "likes": 2286159,
+      "comments": 127563,
+      "url": "https://www.youtube.com/watch?v=kbEC-AGr9n0",
+      "trendingDays": 23
+    },
+    {
+      "rank": 10,
+      "id": "b4iVv91Z6lY",
+      "title": "BTS (방탄소년단) ‘SWIM’ Official MV",
+      "channel": "HYBE LABELS",
+      "thumbnail": "https://i.ytimg.com/vi/b4iVv91Z6lY/default.jpg",
+      "publishedAt": "2026-03-20T03:58:06+00:00",
+      "trendingDate": "2026-03-23",
+      "views": 57044993,
+      "likes": 5509580,
+      "comments": 897289,
+      "url": "https://www.youtube.com/watch?v=b4iVv91Z6lY",
+      "trendingDays": 4
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2025-01",
+      "label": "Jan 25",
+      "appearances": 629,
+      "uniqueVideos": 53,
+      "recordedDays": 31,
+      "appearancesPerDay": 20.29,
+      "medianViews": 2635947
+    },
+    {
+      "month": "2025-02",
+      "label": "Feb 25",
+      "appearances": 931,
+      "uniqueVideos": 74,
+      "recordedDays": 28,
+      "appearancesPerDay": 33.25,
+      "medianViews": 2456461
+    },
+    {
+      "month": "2025-03",
+      "label": "Mar 25",
+      "appearances": 888,
+      "uniqueVideos": 84,
+      "recordedDays": 31,
+      "appearancesPerDay": 28.65,
+      "medianViews": 1386629
+    },
+    {
+      "month": "2025-04",
+      "label": "Apr 25",
+      "appearances": 753,
+      "uniqueVideos": 80,
+      "recordedDays": 29,
+      "appearancesPerDay": 25.97,
+      "medianViews": 1746202
+    },
+    {
+      "month": "2025-05",
+      "label": "Mei 25",
+      "appearances": 1009,
+      "uniqueVideos": 90,
+      "recordedDays": 31,
+      "appearancesPerDay": 32.55,
+      "medianViews": 1703933
+    },
+    {
+      "month": "2025-06",
+      "label": "Jun 25",
+      "appearances": 1171,
+      "uniqueVideos": 90,
+      "recordedDays": 30,
+      "appearancesPerDay": 39.03,
+      "medianViews": 1507159
+    },
+    {
+      "month": "2025-07",
+      "label": "Jul 25",
+      "appearances": 979,
+      "uniqueVideos": 183,
+      "recordedDays": 31,
+      "appearancesPerDay": 31.58,
+      "medianViews": 1019192
+    },
+    {
+      "month": "2025-08",
+      "label": "Agu 25",
+      "appearances": 648,
+      "uniqueVideos": 349,
+      "recordedDays": 31,
+      "appearancesPerDay": 20.9,
+      "medianViews": 62167
+    },
+    {
+      "month": "2025-09",
+      "label": "Sep 25",
+      "appearances": 677,
+      "uniqueVideos": 356,
+      "recordedDays": 30,
+      "appearancesPerDay": 22.57,
+      "medianViews": 62045
+    },
+    {
+      "month": "2025-10",
+      "label": "Okt 25",
+      "appearances": 811,
+      "uniqueVideos": 441,
+      "recordedDays": 30,
+      "appearancesPerDay": 27.03,
+      "medianViews": 69477
+    },
+    {
+      "month": "2025-11",
+      "label": "Nov 25",
+      "appearances": 957,
+      "uniqueVideos": 484,
+      "recordedDays": 30,
+      "appearancesPerDay": 31.9,
+      "medianViews": 95131
+    },
+    {
+      "month": "2025-12",
+      "label": "Des 25",
+      "appearances": 658,
+      "uniqueVideos": 334,
+      "recordedDays": 31,
+      "appearancesPerDay": 21.23,
+      "medianViews": 65254
+    },
+    {
+      "month": "2026-01",
+      "label": "Jan 26",
+      "appearances": 684,
+      "uniqueVideos": 365,
+      "recordedDays": 31,
+      "appearancesPerDay": 22.06,
+      "medianViews": 63139
+    },
+    {
+      "month": "2026-02",
+      "label": "Feb 26",
+      "appearances": 594,
+      "uniqueVideos": 319,
+      "recordedDays": 28,
+      "appearancesPerDay": 21.21,
+      "medianViews": 67546
+    },
+    {
+      "month": "2026-03",
+      "label": "Mar 26",
+      "appearances": 758,
+      "uniqueVideos": 380,
+      "recordedDays": 31,
+      "appearancesPerDay": 24.45,
+      "medianViews": 81478
+    },
+    {
+      "month": "2026-04",
+      "label": "Apr 26",
+      "appearances": 902,
+      "uniqueVideos": 447,
+      "recordedDays": 30,
+      "appearancesPerDay": 30.07,
+      "medianViews": 89070
+    },
+    {
+      "month": "2026-05",
+      "label": "Mei 26",
+      "appearances": 841,
+      "uniqueVideos": 420,
+      "recordedDays": 31,
+      "appearancesPerDay": 27.13,
+      "medianViews": 77335
+    },
+    {
+      "month": "2026-06",
+      "label": "Jun 26",
+      "appearances": 645,
+      "uniqueVideos": 348,
+      "recordedDays": 26,
+      "appearancesPerDay": 24.81,
+      "medianViews": 66164
+    },
+    {
+      "month": "2026-07",
+      "label": "Jul 26",
+      "appearances": 766,
+      "uniqueVideos": 412,
+      "recordedDays": 31,
+      "appearancesPerDay": 24.71,
+      "medianViews": 57386
+    },
+    {
+      "month": "2026-08",
+      "label": "Agu 26",
+      "appearances": 957,
+      "uniqueVideos": 536,
+      "recordedDays": 30,
+      "appearancesPerDay": 31.9,
+      "medianViews": 64704
+    },
+    {
+      "month": "2026-09",
+      "label": "Sep 26",
+      "appearances": 860,
+      "uniqueVideos": 450,
+      "recordedDays": 30,
+      "appearancesPerDay": 28.67,
+      "medianViews": 91537
+    },
+    {
+      "month": "2026-10",
+      "label": "Okt 26",
+      "appearances": 927,
+      "uniqueVideos": 486,
+      "recordedDays": 31,
+      "appearancesPerDay": 29.9,
+      "medianViews": 97047
+    },
+    {
+      "month": "2026-11",
+      "label": "Nov 26",
+      "appearances": 918,
+      "uniqueVideos": 442,
+      "recordedDays": 30,
+      "appearancesPerDay": 30.6,
+      "medianViews": 113909
+    },
+    {
+      "month": "2026-12",
+      "label": "Des 26",
+      "appearances": 673,
+      "uniqueVideos": 339,
+      "recordedDays": 23,
+      "appearancesPerDay": 29.26,
+      "medianViews": 129662
+    }
+  ],
+  "quarters": [
+    {
+      "label": "Jan–Mar 2025",
+      "year": 2025,
+      "quarter": 1,
+      "appearances": 2448,
+      "uniqueVideos": 145,
+      "recordedDays": 90,
+      "share": 12.47
+    },
+    {
+      "label": "Apr–Jun 2025",
+      "year": 2025,
+      "quarter": 2,
+      "appearances": 2933,
+      "uniqueVideos": 199,
+      "recordedDays": 90,
+      "share": 14.94
+    },
+    {
+      "label": "Jul–Sep 2025",
+      "year": 2025,
+      "quarter": 3,
+      "appearances": 2304,
+      "uniqueVideos": 878,
+      "recordedDays": 92,
+      "share": 11.73
+    },
+    {
+      "label": "Okt–Des 2025",
+      "year": 2025,
+      "quarter": 4,
+      "appearances": 2426,
+      "uniqueVideos": 1235,
+      "recordedDays": 91,
+      "share": 12.35
+    },
+    {
+      "label": "Jan–Mar 2026",
+      "year": 2026,
+      "quarter": 1,
+      "appearances": 2036,
+      "uniqueVideos": 1033,
+      "recordedDays": 90,
+      "share": 10.37
+    },
+    {
+      "label": "Apr–Jun 2026",
+      "year": 2026,
+      "quarter": 2,
+      "appearances": 2388,
+      "uniqueVideos": 1186,
+      "recordedDays": 87,
+      "share": 12.16
+    },
+    {
+      "label": "Jul–Sep 2026",
+      "year": 2026,
+      "quarter": 3,
+      "appearances": 2583,
+      "uniqueVideos": 1366,
+      "recordedDays": 91,
+      "share": 13.15
+    },
+    {
+      "label": "Okt–Des 2026",
+      "year": 2026,
+      "quarter": 4,
+      "appearances": 2518,
+      "uniqueVideos": 1228,
+      "recordedDays": 84,
+      "share": 12.82
+    }
+  ]
+}

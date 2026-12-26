@@ -1,0 +1,167 @@
+{
+  "rows": 19636,
+  "unique_videos": 7136,
+  "min_date": "2025-01-01",
+  "max_date": "2026-12-24",
+  "monthly": [
+    {
+      "month": "2025-01",
+      "rows": 629,
+      "unique_videos": 53,
+      "days": 31
+    },
+    {
+      "month": "2025-02",
+      "rows": 931,
+      "unique_videos": 74,
+      "days": 28
+    },
+    {
+      "month": "2025-03",
+      "rows": 888,
+      "unique_videos": 84,
+      "days": 31
+    },
+    {
+      "month": "2025-04",
+      "rows": 753,
+      "unique_videos": 80,
+      "days": 29
+    },
+    {
+      "month": "2025-05",
+      "rows": 1009,
+      "unique_videos": 90,
+      "days": 31
+    },
+    {
+      "month": "2025-06",
+      "rows": 1171,
+      "unique_videos": 90,
+      "days": 30
+    },
+    {
+      "month": "2025-07",
+      "rows": 979,
+      "unique_videos": 183,
+      "days": 31
+    },
+    {
+      "month": "2025-08",
+      "rows": 648,
+      "unique_videos": 349,
+      "days": 31
+    },
+    {
+      "month": "2025-09",
+      "rows": 677,
+      "unique_videos": 356,
+      "days": 30
+    },
+    {
+      "month": "2025-10",
+      "rows": 811,
+      "unique_videos": 441,
+      "days": 30
+    },
+    {
+      "month": "2025-11",
+      "rows": 957,
+      "unique_videos": 484,
+      "days": 30
+    },
+    {
+      "month": "2025-12",
+      "rows": 658,
+      "unique_videos": 334,
+      "days": 31
+    },
+    {
+      "month": "2026-01",
+      "rows": 684,
+      "unique_videos": 365,
+      "days": 31
+    },
+    {
+      "month": "2026-02",
+      "rows": 594,
+      "unique_videos": 319,
+      "days": 28
+    },
+    {
+      "month": "2026-03",
+      "rows": 758,
+      "unique_videos": 380,
+      "days": 31
+    },
+    {
+      "month": "2026-04",
+      "rows": 902,
+      "unique_videos": 447,
+      "days": 30
+    },
+    {
+      "month": "2026-05",
+      "rows": 841,
+      "unique_videos": 420,
+      "days": 31
+    },
+    {
+      "month": "2026-06",
+      "rows": 645,
+      "unique_videos": 348,
+      "days": 26
+    },
+    {
+      "month": "2026-07",
+      "rows": 766,
+      "unique_videos": 412,
+      "days": 31
+    },
+    {
+      "month": "2026-08",
+      "rows": 957,
+      "unique_videos": 536,
+      "days": 30
+    },
+    {
+      "month": "2026-09",
+      "rows": 860,
+      "unique_videos": 450,
+      "days": 30
+    },
+    {
+      "month": "2026-10",
+      "rows": 927,
+      "unique_videos": 486,
+      "days": 31
+    },
+    {
+      "month": "2026-11",
+      "rows": 918,
+      "unique_videos": 442,
+      "days": 30
+    },
+    {
+      "month": "2026-12",
+      "rows": 673,
+      "unique_videos": 339,
+      "days": 23
+    }
+  ],
+  "columns": [
+    "video_id",
+    "video_published_at",
+    "video_trending__date",
+    "video_trending_country",
+    "channel_id",
+    "video_title",
+    "video_default_thumbnail",
+    "video_category_id",
+    "video_duration",
+    "video_view_count",
+    "video_like_count",
+    "video_comment_count",
+    "channel_title"
+  ]
+}
